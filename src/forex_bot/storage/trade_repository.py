@@ -1,0 +1,1 @@
+# trade_repository.py
